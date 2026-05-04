@@ -1,0 +1,20 @@
+[
+  {
+    "name": "plume",
+    "apiKey": "plume_3f4b826a4cdb439e52ed9107c16afdbb",
+    "address": "0xE55c1a79CCe54969Ec83DFEc1A0e16C7528C72c0",
+    "walletPrivateKey": "0x5d3a1499e48d6974ff79377caa9c5ea0b4f8729c020456a565d04f1e31bf5e49",
+    "createdAt": "2026-05-03T20:40:35.244Z",
+    "portfolio": [
+      "0xCB5ff7331193c45f61F05b035ddABE08f13F6BA3",
+      "0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b"
+    ]
+  },
+  {
+    "name": "kel",
+    "apiKey": "plume_25de8e43efbfe160d7908d59821875a4",
+    "address": "0x54DB62A26E70f71aBAe1Ba8FDA8FF8F7eC2b1416",
+    "walletPrivateKey": "0x6f204be7edd5e2b3de7ba16147fd52c0bb874e2e1581cd5498ef1cbc15caba7e",
+    "createdAt": "2026-05-04T07:39:08.778Z"
+  }
+]
